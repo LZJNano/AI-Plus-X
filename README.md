@@ -18,7 +18,7 @@
 
 ## 如何使用
 
-找到页面右侧的 “ [Releases](https://github.com/1wpc/AIplusXController/releases)”，下载安装程序，程序安装后开箱即用。
+找到页面右侧的 “ [Releases](https://github.com/LZJNano/AI-Plus-X/releases)”，下载安装程序，程序安装后开箱即用。
 
 ![找到release](./docs/release1.png)
 ![下载发行版安装包](./docs/release2.png)
